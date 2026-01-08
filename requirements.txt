@@ -1,0 +1,25 @@
+# Voice Translator Dependencies
+# Core AI and API libraries
+openai>=1.0.0
+pyttsx3>=2.90
+argostranslate>=1.9.0  # Local translation engine
+
+# Audio processing and recording
+numpy>=1.24.0,<2.0.0
+sounddevice>=0.4.0
+
+# Speech recognition
+speechrecognition>=3.10.0
+
+# Console output formatting
+termcolor>=2.0.0
+
+# Additional dependencies that may be required by the above packages
+# Note: PyAudio and scipy may need special handling for Python 3.13
+# PyAudio>=0.2.11  # Commented out - install separately if needed
+# scipy>=1.7.0    # Commented out - install separately if needed
+
+# Alternative packages for better Python 3.13 compatibility
+# Use these if the above packages fail to install:
+# pyaudio  # Install via: pip install pyaudio
+# scipy    # Install via: pip install scipy
